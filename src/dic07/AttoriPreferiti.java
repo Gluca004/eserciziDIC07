@@ -19,8 +19,8 @@ public class AttoriPreferiti {
 		}
 		
 		public void stampaLista() {
-			for (int i = 0; i < attori.size(); i++) {
-    			System.out.println("* " + attori.get(i));
+			for (String attore : attori) {
+				System.out.println("# " + attore);
 		}
     }
 }
